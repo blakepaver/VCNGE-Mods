@@ -7,4 +7,5 @@ Ammarovic's '86 Timecycle
 The Nextgen Edition - Better Handling
 
 <img width="385" height="216" alt="image" src="https://github.com/user-attachments/assets/06841463-1aae-47e8-bd5b-8bd4a66e909e"/> 
+
 https://www.nexusmods.com/grandtheftautovicecity/mods/631?tab=description Improves the handling of all cars and bikes for The Nextgen Edition.
