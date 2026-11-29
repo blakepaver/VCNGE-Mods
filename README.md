@@ -19,3 +19,19 @@ https://www.nexusmods.com/gta4/mods/1411 A complete vehicle customization and tu
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7f5261c7-03ba-459a-b686-ecf09e85c08c" />
 
 https://www.nexusmods.com/gta4/mods/1787 Bring the original PS2 Vice City atmosphere to Vice City Actual Nextgen Edition. Featuring the iconic warm colour palette, vibrant tropical hues, distinctive lighting and nostalgic weather conditions, this timecycle faithfully recreates the unmistakable visual identity of the PlayStation 2 release.
+
+# GTA Vice City NextGen Edition HD CarPack -lore friendly- by myst7
+<img width="1482" height="400" alt="image" src="https://github.com/user-attachments/assets/14cfd8b8-fb19-4f85-9278-964e9d9fe4f2" />
+
+https://www.nexusmods.com/gta4/mods/530 Complete HD CarPack for GTA VC NGE 
+*All Vehicles (except some mission related; RC, etc) replaced by lore friendly, normal size HD vehicles
+*Each Vehicles (cars/boats/bikes/helicopters) replaced by counterpart or similliar vehicle from GTA IV / GTA V / or customized ones of the above
+*All Vehicles are from 80's or older according to gtawiki (only few exceptions from 90's)
+*Each vehicle with correct animation (hands on the steering wheel, sitting position, etc..) - edited vehicles.ide
+*Corrected handling of some cars to to avoid tipping over when cornering - slightly edited original GTA VC NGE handling
+*All Vehicles with VC plates and some with edited ads
+*Small size of file (106 Mb) to avoid "Taxi Bug" and increase performance while maintaining high quality of the models
+*All Vehicles are missions friendly (some changed to match the game and some left original NGE)
+*Some Vehicles are replaced with another than original GTA VCE NGE but fitting to era
+(it's caused because there are no good replacement for them at this moment.
+There are equal models converted form GTA V to IV but have many bugs and issues so there were not used in this modpack)
