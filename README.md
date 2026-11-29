@@ -1,3 +1,4 @@
 # VCNGE-Mods
 Collection of all mods for VCNGE and The Actual next Gen Edition  https://sharemods.com/prws59uhhxgd/GTA_VCANGE_v8.0___40_Main__41_.zip.html = Main and https://sharemods.com/076vifun0j22/GTA_VCANGE_v8.0___40_Optionals__41_.zip.html = Optionals
-<img width="385" height="216" alt="image" src="https://github.com/user-attachments/assets/3f5a9413-3143-49b2-93cd-4912095affc7" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9b8a1d19-5597-4c24-86ab-93f3d20b6b88" /> https://www.nexusmods.com/gta4/mods/1793?tab=files&file_id=4723 Experience Vice City through a vision of Miami in 1986. Inspired by the era's unmistakable atmosphere, this timecycle brings together sun-soaked days, warm tropical colours, vibrant sunsets and neon-lit nights. Carefully balanced lighting, colours and weather create a distinctive 1980s mood, giving Vice City a fresh yet nostalgic visual identity.
