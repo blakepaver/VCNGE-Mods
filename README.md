@@ -35,3 +35,9 @@ https://www.nexusmods.com/gta4/mods/530 Complete HD CarPack for GTA VC NGE
 *Some Vehicles are replaced with another than original GTA VCE NGE but fitting to era
 (it's caused because there are no good replacement for them at this moment.
 There are equal models converted form GTA V to IV but have many bugs and issues so there were not used in this modpack)
+
+# DLSS-IV
+<img width="385" height="216" alt="image" src="https://github.com/user-attachments/assets/8a418bbb-f1e7-41b3-bc09-4336e614a52f" />
+
+https://www.nexusmods.com/gta4/mods/1430 A mod that adds NATIVE DLSS/ FSR/ XeSS upscaling/Anti Aliasing (and a custom built frame gen) along with proper HDR support to GTA VCANGE while also increasing the game's performance.
+*Note*  Intended for gta4 CE and 1.0.8.0 but is compatible with VCANGE
